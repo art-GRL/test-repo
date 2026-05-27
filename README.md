@@ -1,2 +1,1 @@
-# test-repo
-AI-assisted test repository
+﻿hello from AI assistant
